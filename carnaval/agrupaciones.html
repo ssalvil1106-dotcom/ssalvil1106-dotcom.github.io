@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- Indica que el documento está escrito en HTML5 -->
+<html lang="es">
+  <head>
+    <!-- Codificación de caracteres: permite ver bien tildes y la ñ -->
+    <meta charset="UTF-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agrupaciones - Carnaval de Cádiz</title>
+    <!-- Misma hoja de estilos que index.html, para que ambas páginas se vean igual -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <!-- CABECERA: igual que en index.html (queda fija arriba por el CSS) -->
+    <header>
+      <p>Sergio Salas</p>
+      <h1>Carnaval de Cádiz</h1>
+    </header>
+
+    <!-- CONTENEDOR: pone el menú a la izquierda y el contenido a la derecha -->
+    <div class="contenedor">
+      <!-- MENÚ DE NAVEGACIÓN: el mismo que en index.html -->
+      <nav>
+        <ul>
+          <li><a href="https://carnavaldecadiz.com">Carnaval Cádiz</a></li>
+          <li><a href="https://www.google.com">Google</a></li>
+          <!-- target="_blank" abre este enlace en una pestaña nueva -->
+          <li>
+            <a
+              href="https://drive.google.com/drive/folders/1lHC6L1Vx3kMHvCocOIc6mAJjWXSI-dgJ?usp=drive_link"
+              target="_blank"
+              >Mi Google Drive</a
+            >
+          </li>
+          <li><a href="agrupaciones.html">Agrupaciones</a></li>
+        </ul>
+      </nav>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main>
+        <!-- Usamos un solo article para que el contenido tenga el mismo aspecto de caja
+                 que en la página de inicio y ocupe todo el ancho disponible -->
+        <article>
+          <h2>Tipos de agrupaciones</h2>
+
+          <!-- Lista con los cuatro tipos de agrupaciones del Carnaval -->
+          <ul>
+            <li>
+              <strong>Coros:</strong> agrupaciones grandes que cantan
+              acompañadas de guitarras, bandurrias y laúdes, y que suelen salir
+              subidas en carrozas.
+            </li>
+            <li>
+              <strong>Comparsas:</strong> cantan con un tono más serio y
+              poético, con letras muy trabajadas y disfraces muy cuidados.
+            </li>
+            <li>
+              <strong>Chirigotas:</strong> son las más divertidas, con cuplés y
+              estribillos que hacen reír y critican la actualidad.
+            </li>
+            <li>
+              <strong>Cuartetos:</strong> grupos pequeños de cuatro personas que
+              hacen humor con un estilo más teatral.
+            </li>
+          </ul>
+
+          <!-- El pie de la caja lleva el enlace para volver a la página de inicio -->
+          <footer>
+            <a href="index.html">Volver al inicio</a>
+          </footer>
+        </article>
+      </main>
+    </div>
+
+    <!-- PIE DE PÁGINA: el mismo que en index.html (fijo abajo por el CSS) -->
+    <footer>
+      <p>© 2026 Sergio Salas - Carnaval de Cádiz</p>
+    </footer>
+  </body>
+</html>

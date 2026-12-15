@@ -1,0 +1,58 @@
+body {
+  background-color: #e6e6e6;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+header h1 {
+  width: 70%;
+  margin: 0 auto 40px auto;
+  background-color: white;
+  color: #00008b;
+  text-align: center;
+  font-size: 40px;
+  border-top: 1px solid blue;
+  border-bottom: 1px solid blue;
+}
+
+/* Menú vertical */
+nav {
+  overflow: hidden;
+  width: 180px;
+  margin-left: 30px;
+  padding: 10px 0;
+  background-color: #f5aeae;
+  border: 3px solid #800000;
+  border-radius: 15px;
+  box-shadow: 4px 4px 6px #666666;
+}
+
+nav ul {
+  list-style-type: circle;
+  list-style-image: url("../imagenes/carpeta.gif");
+  margin: 0 10px 0 10px;
+  padding-left: 25px;
+}
+
+nav ul li {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Orden obligatorio: link, visited, hover */
+a:link {
+  color: blue;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:visited {
+  color: blue;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: white;
+  text-decoration: underline;
+}

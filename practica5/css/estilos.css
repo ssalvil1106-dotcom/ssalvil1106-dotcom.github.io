@@ -1,0 +1,48 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12px;
+  color: black;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+table {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12px;
+  font-weight: normal;
+  color: black;
+  margin: 0 auto 30px auto;
+  text-align: center;
+  border: 1px solid #cccccc;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: yellow;
+  color: #b8860b;
+  padding: 10px 15px;
+  border-bottom: 2px solid #b8860b;
+}
+
+td {
+  padding: 8px 15px;
+}
+
+caption {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 36px;
+  color: green;
+  text-align: center;
+}
+
+/* Clase independiente para cambiar el color de fondo de las filas */
+tr.alterna {
+  background-color: #dce6f4;
+}

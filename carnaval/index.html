@@ -1,0 +1,132 @@
+<!doctype html>
+<!-- Indica que el documento está escrito en HTML5 -->
+<html lang="es">
+  <head>
+    <!-- Codificación de caracteres: permite ver bien tildes y la ñ -->
+    <meta charset="UTF-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carnaval de Cádiz</title>
+    <!-- Enlace a la hoja de estilos (ruta relativa, carpeta css) -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <!-- CABECERA: nombre del autor y título de la web -->
+    <header>
+      <p>Sergio Salas</p>
+      <h1>Carnaval de Cádiz</h1>
+    </header>
+
+    <!-- CONTENEDOR: agrupa el menú y las cajas para poder ponerlos uno al lado del otro con CSS -->
+    <div class="contenedor">
+      <!-- MENÚ DE NAVEGACIÓN: aparece a la izquierda -->
+      <nav>
+        <ul>
+          <li><a href="https://carnavaldecadiz.com">Carnaval Cádiz</a></li>
+          <li><a href="https://www.google.com">Google</a></li>
+          <!-- target="_blank" abre este enlace en una pestaña nueva -->
+          <li>
+            <a
+              href="https://drive.google.com/drive/folders/1lHC6L1Vx3kMHvCocOIc6mAJjWXSI-dgJ?usp=drive_link"
+              target="_blank"
+              >Mi Google Drive</a
+            >
+          </li>
+          <!-- Enlace a otra página de nuestro proyecto -->
+          <li><a href="agrupaciones.html">Agrupaciones</a></li>
+        </ul>
+      </nav>
+
+      <!-- CONTENIDO PRINCIPAL: las tres cajas van a la derecha del menú -->
+      <main>
+        <!-- Caja 1: texto sobre el origen y la historia del Carnaval -->
+        <article>
+          <h2>Caja Izquierda</h2>
+          <p>
+            El Carnaval de Cádiz es una de las fiestas más conocidas de España.
+            Se cree que sus raíces llegan de las celebraciones que los
+            comerciantes traían a la ciudad a partir del siglo XVI, con
+            influencias de los carnavales de Italia, como el de Venecia.
+          </p>
+          <p>
+            Con el paso del tiempo, el pueblo gaditano le dio un carácter
+            propio: el humor, la crítica y la música. Nacieron así las
+            agrupaciones (coros, comparsas, chirigotas y cuartetos), que cantan
+            coplas llenas de ingenio sobre la actualidad.
+          </p>
+          <p>
+            La fiesta tuvo épocas de prohibición, sobre todo durante la
+            dictadura de Franco, y se recuperó con fuerza después. Hoy el
+            concurso de agrupaciones se celebra en el Gran Teatro Falla y las
+            calles de Cádiz se llenan de disfraces durante esos días.
+          </p>
+          <footer>Pie de caja 1</footer>
+        </article>
+
+        <!-- Caja 2: imagen del Gran Teatro Falla -->
+        <article>
+          <h2>Caja Centro</h2>
+          <!-- El texto alt describe la imagen si no se puede cargar y ayuda a lectores de pantalla -->
+          <img
+            src="img/gran_teatro_falla.jpg"
+            alt="Fachada del Gran Teatro Falla en Cádiz"
+          />
+          <footer>Gran Teatro Falla</footer>
+        </article>
+
+        <!-- Caja 3: tabla con el horario de la semana -->
+        <article>
+          <h2>Tablas</h2>
+
+          <table>
+            <!-- Cabecera de la tabla: los días de la semana -->
+            <thead>
+              <tr>
+                <!-- scope="col" indica que cada celda es el título de su columna -->
+                <th scope="col">Lun</th>
+                <th scope="col">Mar</th>
+                <th scope="col">Mié</th>
+                <th scope="col">Jue</th>
+                <th scope="col">Vie</th>
+              </tr>
+            </thead>
+
+            <!-- Cuerpo de la tabla: los datos -->
+            <tbody>
+              <!-- Fila de modalidades. La primera celda es th scope="row" (título de su fila) para poder destacarla con CSS -->
+              <tr>
+                <th scope="row">Coros</th>
+                <td>Comp.</td>
+                <td>Chirig.</td>
+                <td>Cuart.</td>
+                <td>Final</td>
+              </tr>
+              <!-- Fila de horas -->
+              <tr>
+                <th scope="row">20:00</th>
+                <td>20:30</td>
+                <td>20:30</td>
+                <td>21:00</td>
+                <td>22:00</td>
+              </tr>
+            </tbody>
+
+            <!-- Pie de la tabla: una sola celda que ocupa las 5 columnas (colspan="5") -->
+            <tfoot>
+              <tr>
+                <td colspan="5">Pie de tabla combinado</td>
+              </tr>
+            </tfoot>
+          </table>
+
+          <footer>Pie de caja 3</footer>
+        </article>
+      </main>
+    </div>
+
+    <!-- PIE DE PÁGINA: aparece al final de toda la web -->
+    <footer>
+      <p>© 2026 Sergio Salas - Carnaval de Cádiz</p>
+    </footer>
+  </body>
+</html>

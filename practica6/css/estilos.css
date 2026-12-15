@@ -1,0 +1,146 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+}
+
+/* Estructura general con grid */
+div#pagina {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  grid-template-areas:
+    "cabecera cabecera"
+    "menu lateral"
+    "principal lateral"
+    "pie pie";
+  width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  grid-area: cabecera;
+}
+
+header h1 {
+  background-color: #4caf50;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: normal;
+  text-align: center;
+  margin: 10px auto;
+  padding: 5px 20px;
+}
+
+nav {
+  grid-area: menu;
+  background-color: #006400;
+  overflow: hidden;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 3px 5px;
+}
+
+nav ul li {
+  float: left;
+  margin-right: 10px;
+}
+
+section {
+  grid-area: principal;
+  background-color: #d4f2a2;
+  padding: 10px 30px 40px 30px;
+}
+
+section h2 {
+  text-align: center;
+  color: #556b2f;
+  font-family: Verdana, sans-serif;
+}
+
+section h3 {
+  color: #4b0082;
+  font-family: Verdana, sans-serif;
+  font-size: 12px;
+}
+
+section article p.texto {
+  background-color: white;
+  border: 2px solid cyan;
+  padding: 15px;
+  font-family: Verdana, sans-serif;
+  font-size: 11px;
+}
+
+aside {
+  grid-area: lateral;
+  background-color: #f5d0f5;
+  padding: 15px;
+}
+
+aside div#publicidad {
+  background-color: white;
+  border: 2px solid blue;
+  padding: 10px;
+}
+
+aside div#publicidad p.aviso {
+  font-weight: bold;
+  font-size: 12px;
+}
+
+aside div#publicidad h2 {
+  text-align: center;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+aside div#publicidad p.info {
+  font-size: 11px;
+}
+
+footer {
+  grid-area: pie;
+  background-color: #bbeff5;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 11px;
+  color: blue;
+}
+
+/* Orden obligatorio: link, visited, hover */
+nav a:link {
+  color: yellow;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+nav a:visited {
+  color: yellow;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+footer a:link,
+footer a:visited {
+  color: green;
+}
+
+footer a:hover {
+  color: red;
+}
+
+aside a:link,
+aside a:visited {
+  color: blue;
+}
+
+aside a:hover {
+  color: red;
+}

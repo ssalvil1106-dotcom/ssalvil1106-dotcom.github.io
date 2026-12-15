@@ -1,0 +1,247 @@
+/* ===== REGLAS GENERALES ===== */
+
+/* Con border-box, el padding y el borde cuentan dentro del ancho de cada elemento.
+   Así es más fácil calcular tamaños y no se desbordan las cajas */
+* {
+  box-sizing: border-box;
+}
+
+/* ===== CUERPO DE LA PÁGINA ===== */
+body {
+  font-family: Arial, sans-serif;
+  /* Tema oscuro: fondo casi negro y texto claro */
+  background-color: #121212;
+  color: #eeeeee;
+  margin: 0;
+  /* El header y el footer están fijos y "flotan" encima del contenido.
+       Este espacio arriba y abajo evita que tapen el texto */
+  padding-top: 100px;
+  padding-bottom: 70px;
+}
+
+/* ===== CABECERA ===== */
+
+/* position: fixed deja la cabecera pegada arriba aunque se haga scroll */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #4a1a6b;
+  color: white;
+  padding: 10px 20px;
+}
+
+/* Quitamos los márgenes por defecto para que la altura de la cabecera
+   sea fácil de calcular y encaje con el padding del body */
+header p,
+header h1 {
+  margin: 0;
+}
+
+/* ===== DISPOSICIÓN: MENÚ A LA IZQUIERDA + CAJAS A LA DERECHA ===== */
+
+/* display: flex coloca a sus hijos (nav y main) uno al lado del otro, en la misma fila.
+   Por defecto, los dos se estiran hasta tener la misma altura */
+.contenedor {
+  display: flex;
+}
+
+/* ===== MENÚ LATERAL ===== */
+
+/* Ancho fijo para que el menú no cambie de tamaño; flex-shrink: 0 evita que se encoja */
+nav {
+  width: 200px;
+  flex-shrink: 0;
+  background-color: #2d1042;
+}
+
+/* Quitamos los puntos de la lista y los márgenes por defecto */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* display: block hace que todo el rectángulo del enlace sea clicable
+   y que los enlaces se apilen en vertical */
+nav a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Efecto al pasar el ratón por encima: fondo amarillo y texto negro */
+nav a:hover {
+  background-color: #f5c518;
+  color: black;
+}
+
+/* ===== CONTENIDO PRINCIPAL: LAS TRES CAJAS EN FILA ===== */
+
+/* flex: 1 hace que el main ocupe todo el espacio que deja el menú.
+   min-width: 0 evita que el contenido (como la imagen) lo ensanche de más.
+   Dentro, otro display: flex pone las tres cajas en horizontal,
+   y gap deja un espacio entre ellas */
+main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ===== CAJAS (ARTICLE) ===== */
+
+/* flex: 1 reparte el ancho a partes iguales entre las tres cajas.
+   Las hacemos flex en columna para poder empujar su pie siempre hacia abajo,
+   así los tres pies quedan alineados aunque el contenido tenga distinta altura.
+   overflow-x: auto es una red de seguridad: si algo no cabe en el ancho
+   de la caja (como la tabla), aparece una barra de desplazamiento dentro de la caja
+   en vez de salirse de ella */
+article {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  /* Caja gris oscura con borde morado claro para que se distinga del fondo */
+  background-color: #1e1e1e;
+  color: #eeeeee;
+  border: 2px solid #7b3fa0;
+  border-radius: 10px;
+  padding: 15px;
+  overflow-x: auto;
+}
+
+/* margin-top: auto empuja el pie al final de la caja */
+article footer {
+  margin-top: auto;
+  background-color: #f5c518;
+  color: black;
+  text-align: center;
+  padding: 10px;
+}
+
+/* El enlace "Volver al inicio" va en negro para leerse sobre el pie amarillo */
+article footer a {
+  color: black;
+}
+
+/* ===== IMAGEN DE LA CAJA 2 ===== */
+
+/* display: block + margin horizontal auto = imagen centrada.
+   max-width: 100% impide que sea más ancha que la caja y
+   height: auto mantiene la proporción para que no se deforme */
+article img {
+  display: block;
+  margin: 0 auto 15px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== TABLA DE LA CAJA 3 ===== */
+
+/* La tabla ocupa todo el ancho de la caja.
+   border-collapse: collapse junta los bordes de las celdas en una sola línea.
+   El margen de abajo la separa del pie de la caja.
+   El tamaño de letra pequeño ayuda a que quepan las 5 columnas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+  font-size: 0.8em;
+}
+
+/* Bordes, espacio interior y texto centrado para todas las celdas (th y td).
+   El borde morado claro se ve bien sobre fondo oscuro.
+   El padding lateral es pequeño para ganar sitio en las cajas estrechas */
+th,
+td {
+  border: 1px solid #7b3fa0;
+  padding: 6px 2px;
+  text-align: center;
+}
+
+/* Cabecera de columnas (Lun, Mar...): fondo morado y texto blanco */
+thead th {
+  background-color: #4a1a6b;
+  color: white;
+}
+
+/* Primera columna destacada: solo las celdas th del cuerpo (scope="row"),
+   con fondo amarillo, texto negro para que contraste, y negrita */
+tbody th {
+  background-color: #f5c518;
+  color: black;
+  font-weight: bold;
+}
+
+/* Fila combinada (colspan="5"): fondo morado oscuro y texto blanco */
+tfoot td {
+  background-color: #3a2250;
+  color: white;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+
+/* Solo afecta al footer final de la página (hijo directo de body).
+   Así no cambia los footers que hay dentro de las cajas (article) */
+body > footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  /* Texto negro porque el degradado es amarillo-dorado (claro) */
+  color: black;
+  /* Degradado horizontal: amarillo a la izquierda y dorado a la derecha */
+  background: linear-gradient(to right, #f5c518, #c98a00);
+}
+
+/* Sin margen en el párrafo para que el pie no crezca de más */
+body > footer p {
+  margin: 0;
+}
+
+/* ===== DISEÑO ADAPTABLE (PANTALLAS PEQUEÑAS) ===== */
+
+/* Estas reglas solo se aplican cuando la pantalla mide 768px de ancho o menos
+   (móviles y tablets pequeñas). Va al final del archivo para que
+   sus reglas ganen a las anteriores */
+@media (max-width: 768px) {
+  /* El menú y las cajas pasan a apilarse: menú arriba y cajas debajo */
+  .contenedor {
+    flex-direction: column;
+  }
+
+  /* El menú ocupa todo el ancho de la pantalla en lugar de 200px */
+  nav {
+    width: 100%;
+  }
+
+  /* Los enlaces se colocan en horizontal, en una fila.
+       flex-wrap deja que pasen a otra línea si no caben */
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  /* Cada elemento de la lista crece para repartirse el ancho de la fila */
+  nav li {
+    flex: 1 1 auto;
+  }
+
+  /* El texto de cada enlace se centra y el padding se reduce
+       para que quepan más enlaces por fila */
+  nav a {
+    text-align: center;
+    padding: 12px 15px;
+  }
+
+  /* Las tres cajas pasan a una sola columna, una debajo de otra */
+  main {
+    flex-direction: column;
+  }
+}
