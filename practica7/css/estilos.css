@@ -1,0 +1,82 @@
+body {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 14px;
+  color: #222222;
+  background-color: #fff8e1;
+  width: 700px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #b22222;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+header p {
+  text-align: center;
+}
+
+fieldset {
+  background-color: white;
+  border: 2px solid #b22222;
+  border-radius: 10px;
+  margin: 20px 0;
+  padding: 10px 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #b22222;
+  padding: 0 10px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  border: 1px solid #999999;
+  padding: 4px;
+}
+
+/* Las etiquetas de radio y checkbox no van en negrita */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+p.botones {
+  text-align: center;
+}
+
+input[type="submit"] {
+  background-color: #b22222;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  font-weight: bold;
+}
+
+input[type="reset"] {
+  background-color: #cccccc;
+  border: none;
+  padding: 8px 20px;
+}
+
+input[type="submit"]:hover {
+  background-color: #7f1515;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  margin: 20px 0;
+}

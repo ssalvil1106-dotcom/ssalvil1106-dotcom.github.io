@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Formulario de inscripción a una agrupación del Carnaval de Cádiz hecho con HTML5 y CSS3." />
+    <title>Inscripción Carnaval de Cádiz - Práctica 7 (Formulario)</title>
+    <link rel="stylesheet" href="css/estilos.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <h1>Inscripción al Carnaval de Cádiz</h1>
+      <p>Rellena el formulario para apuntarte a una agrupación.</p>
+    </header>
+
+    <main>
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Datos personales</legend>
+
+          <p>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" size="30" required />
+          </p>
+          <p>
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" size="30" required />
+          </p>
+          <p>
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" size="30" required />
+          </p>
+          <p>
+            <label for="telefono">Teléfono:</label>
+            <input type="text" id="telefono" name="telefono" size="12" maxlength="9" />
+          </p>
+          <p>
+            <label for="clave">Contraseña:</label>
+            <input type="password" id="clave" name="clave" size="20" required />
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tu agrupación</legend>
+
+          <p>
+            <label for="tipo">Tipo de agrupación:</label>
+            <select id="tipo" name="tipo">
+              <option value="chirigota">Chirigota</option>
+              <option value="comparsa">Comparsa</option>
+              <option value="coro">Coro</option>
+              <option value="cuarteto">Cuarteto</option>
+            </select>
+          </p>
+
+          <p>Experiencia previa:</p>
+          <p>
+            <input type="radio" id="exp-si" name="experiencia" value="si" />
+            <label for="exp-si">Sí</label>
+            <input type="radio" id="exp-no" name="experiencia" value="no" checked />
+            <label for="exp-no">No</label>
+          </p>
+
+          <p>Qué sabes hacer:</p>
+          <p>
+            <input type="checkbox" id="cantar" name="habilidades" value="cantar" />
+            <label for="cantar">Cantar</label>
+            <input type="checkbox" id="instrumento" name="habilidades" value="instrumento" />
+            <label for="instrumento">Tocar un instrumento</label>
+            <input type="checkbox" id="letras" name="habilidades" value="letras" />
+            <label for="letras">Escribir letras</label>
+            <input type="checkbox" id="disfraces" name="habilidades" value="disfraces" />
+            <label for="disfraces">Hacer disfraces</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Cuéntanos más</legend>
+
+          <p>
+            <label for="comentarios">¿Por qué quieres participar?</label>
+          </p>
+          <p>
+            <textarea id="comentarios" name="comentarios" rows="5" cols="50"></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="condiciones" name="condiciones" value="acepto" required />
+            <label for="condiciones">Acepto las condiciones de participación</label>
+          </p>
+        </fieldset>
+
+        <p class="botones">
+          <input type="submit" value="Enviar inscripción" />
+          <input type="reset" value="Borrar todo" />
+        </p>
+      </form>
+    </main>
+
+    <footer>
+      <p>Práctica 7 - Aplicaciones Web, 2º SMR</p>
+    </footer>
+  </body>
+</html>
