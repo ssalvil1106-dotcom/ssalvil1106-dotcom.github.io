@@ -1,10 +1,11 @@
+/* border-box: el padding y el borde se cuentan dentro del ancho de la caja */
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-famil: Verdana, sans-serif;
+  font-family: Verdana, sans-serif;
   background: #f4f4f8;
   color: #222;
 }
@@ -31,6 +32,7 @@ main {
 
 .tarjetas {
   display: grid;
+  /* auto-fit: las tarjetas se reparten solas en columnas de al menos 240px */
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 20px;
 }
@@ -64,4 +66,31 @@ footer {
   text-align: center;
   padding: 20px;
   color: #666;
+}
+
+/* Sección del repositorio */
+.repositorio {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.repositorio h2 {
+  margin-top: 0;
+}
+
+.repositorio a {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #2c3e50;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.repositorio a:hover {
+  background: #c0392b;
 }

@@ -2,8 +2,10 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Sergio - Portfolio</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
     <link rel="stylesheet" href="css/estilos.css" />
   </head>
   <body>
@@ -13,6 +15,7 @@
     </header>
 
     <main>
+      <!-- Cada trabajo es una tarjeta; el CSS las coloca con grid -->
       <div class="tarjetas">
         <article class="tarjeta">
           <h3>Práctica 1</h3>
@@ -74,6 +77,17 @@
           <a href="examen-apweb/">Ver examen</a>
         </article>
       </div>
+
+      <!-- Sección que lleva al repositorio de GitHub; target="_blank" lo abre en otra pestaña -->
+      <section class="repositorio">
+        <h2>Repositorio</h2>
+        <p>Todo el código de estos trabajos está en mi repositorio de GitHub.</p>
+        <a
+          href="https://github.com/ssalvil1106-dotcom/ssalvil1106-dotcom.github.io"
+          target="_blank"
+          >Ver el repositorio en GitHub</a
+        >
+      </section>
     </main>
 
     <footer>

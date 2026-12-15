@@ -2,13 +2,18 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Descripción de la página que usan los buscadores -->
     <meta name="description" content="Portada de una revista sobre el Carnaval de Cádiz maquetada con HTML5 y CSS grid." />
     <title>Mi revista sobre el Carnaval</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
     <link rel="stylesheet" href="css/estilos.css" type="text/css" />
   </head>
   <body>
+    <!-- Contenedor con id: el CSS lo convierte en una cuadrícula (grid) -->
     <div id="pagina">
+      <!-- header, nav, section, aside, article y footer son etiquetas semánticas de HTML5 -->
       <header>
         <h1>Mi revista sobre el Carnaval</h1>
       </header>
@@ -27,6 +32,7 @@
 
         <article>
           <h3>Artículo primero</h3>
+          <!-- Clase para dar estilo al párrafo: en el CSS es p.texto -->
           <p class="texto">
             El Carnaval de Cádiz es una fiesta llena de música, humor y crítica.
             Cada año las agrupaciones preparan sus coplas durante muchos meses
@@ -45,6 +51,7 @@
       </section>
 
       <aside>
+        <!-- div con id para el espacio reservado a la publicidad -->
         <div id="publicidad">
           <p class="aviso">Espacio reservado para publicidad</p>
           <h2>Anúnciate aquí</h2>

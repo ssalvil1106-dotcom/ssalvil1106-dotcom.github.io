@@ -18,10 +18,10 @@ table {
   font-size: 12px;
   font-weight: normal;
   color: black;
-  margin: 0 auto 30px auto;
+  margin: 0 auto 30px auto; /* auto a los lados centra la tabla */
   text-align: center;
   border: 1px solid #cccccc;
-  border-collapse: collapse;
+  border-collapse: collapse; /* junta los bordes de las celdas en uno solo */
 }
 
 th {
@@ -43,6 +43,7 @@ caption {
 }
 
 /* Clase independiente para cambiar el color de fondo de las filas */
+/* tr.nombre: clase aplicada solo a filas (class="alterna") */
 tr.alterna {
   background-color: #dce6f4;
 }

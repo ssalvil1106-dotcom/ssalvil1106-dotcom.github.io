@@ -6,7 +6,7 @@ body {
 
 header h1 {
   width: 70%;
-  margin: 0 auto 40px auto;
+  margin: 0 auto 40px auto; /* auto a los lados centra el título */
   background-color: white;
   color: #00008b;
   text-align: center;
@@ -17,19 +17,19 @@ header h1 {
 
 /* Menú vertical */
 nav {
-  overflow: hidden;
+  overflow: hidden; /* en lugar de poner alto, la caja se adapta al contenido */
   width: 180px;
   margin-left: 30px;
   padding: 10px 0;
   background-color: #f5aeae;
   border: 3px solid #800000;
-  border-radius: 15px;
-  box-shadow: 4px 4px 6px #666666;
+  border-radius: 15px; /* esquinas redondeadas */
+  box-shadow: 4px 4px 6px #666666; /* sombra de la caja */
 }
 
 nav ul {
   list-style-type: circle;
-  list-style-image: url("../imagenes/carpeta.gif");
+  list-style-image: url("../imagenes/carpeta.gif"); /* cambia los círculos de la lista por la imagen carpeta.gif */
   margin: 0 10px 0 10px;
   padding-left: 25px;
 }
@@ -52,6 +52,7 @@ a:visited {
   text-decoration: none;
 }
 
+/* a:hover: estilo cuando el ratón pasa por encima del enlace */
 a:hover {
   color: white;
   text-decoration: underline;

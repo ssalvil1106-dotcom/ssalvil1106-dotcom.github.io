@@ -2,9 +2,12 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Descripción de la página que usan los buscadores -->
     <meta name="description" content="Ficha del Honda Civic con imágenes, lista de características y presupuesto." />
     <title>Honda Civic - Massu Car Boutique</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
     <link rel="stylesheet" href="css/estilos.css" type="text/css" />
   </head>
   <body>
@@ -14,6 +17,7 @@
     </header>
 
     <main>
+      <!-- La imagen va antes del párrafo; el CSS la coloca a la derecha con float -->
       <img class="derecha" src="imagenes/honda1.jpg" alt="Honda Civic blanco" width="125" height="89" />
       <p>
         El Civic tiene un equipamiento de serie completo, todos tienen control
@@ -26,6 +30,7 @@
         diferenciadores de la carrocería.
       </p>
 
+      <!-- La imagen va antes del párrafo; el CSS la coloca a la izquierda con float -->
       <img class="izquierda" src="imagenes/honda2.jpg" alt="Honda Civic amarillo" width="127" height="95" />
       <p>
         El Civic se caracteriza porque es más bien duro (y algo seco) de
@@ -38,6 +43,7 @@
       </p>
 
       <h2>Características</h2>
+      <!-- Lista ordenada (numerada) -->
       <ol>
         <li>Sistema de seguridad ABS y ESP.</li>
         <li>Dirección asistida.</li>
@@ -49,9 +55,11 @@
       </ol>
 
       <h2>Presupuesto</h2>
+      <!-- Clase para el párrafo del precio; el span pone en rojo solo el importe -->
       <p class="presupuesto">Precio: <span class="precio">18.000 Euros</span></p>
 
       <h2>Fotografías</h2>
+      <!-- div (capa) que agrupa las fotos para poder centrarlas con CSS -->
       <div class="fotos">
         <img src="imagenes/honda3.jpg" alt="Honda Civic gris visto por detrás" width="143" height="95" />
         <img src="imagenes/honda4.jpg" alt="Honda Civic negro visto de frente" width="135" height="74" />
@@ -62,6 +70,7 @@
     <footer>
       <p>
         Página oficial de Honda:
+        <!-- target="_blank" abre la página de Honda en otra pestaña -->
         <a href="http://www.honda.es/" target="_blank">www.nuevohondacivic.com</a>
       </p>
     </footer>

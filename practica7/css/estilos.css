@@ -22,7 +22,7 @@ header p {
 fieldset {
   background-color: white;
   border: 2px solid #b22222;
-  border-radius: 10px;
+  border-radius: 10px; /* esquinas redondeadas */
   margin: 20px 0;
   padding: 10px 20px;
 }
@@ -37,6 +37,7 @@ label {
   font-weight: bold;
 }
 
+/* Selector de atributo: elige los input según su tipo (type) */
 input[type="text"],
 input[type="email"],
 input[type="password"],
@@ -47,6 +48,7 @@ textarea {
 }
 
 /* Las etiquetas de radio y checkbox no van en negrita */
+/* El + elige el label que va justo después del input */
 input[type="radio"] + label,
 input[type="checkbox"] + label {
   font-weight: normal;
@@ -71,6 +73,7 @@ input[type="reset"] {
   padding: 8px 20px;
 }
 
+/* :hover = estilo cuando el ratón pasa por encima del botón */
 input[type="submit"]:hover {
   background-color: #7f1515;
 }

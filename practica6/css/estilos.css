@@ -5,8 +5,9 @@ body {
 
 /* Estructura general con grid */
 div#pagina {
-  display: grid;
-  grid-template-columns: 4fr 1fr;
+  display: grid; /* activa la cuadrícula (grid) */
+  grid-template-columns: 4fr 1fr; /* dos columnas: la primera 4 veces más ancha que la segunda */
+  /* Dibuja la estructura con nombres de zonas; cada etiqueta elige su zona con grid-area */
   grid-template-areas:
     "cabecera cabecera"
     "menu lateral"
@@ -17,7 +18,7 @@ div#pagina {
 }
 
 header {
-  grid-area: cabecera;
+  grid-area: cabecera; /* esta etiqueta ocupa la zona "cabecera" (igual con el resto) */
 }
 
 header h1 {
@@ -34,7 +35,7 @@ header h1 {
 nav {
   grid-area: menu;
   background-color: #006400;
-  overflow: hidden;
+  overflow: hidden; /* la caja se adapta al contenido (necesario con float) */
 }
 
 nav ul {
@@ -44,7 +45,7 @@ nav ul {
 }
 
 nav ul li {
-  float: left;
+  float: left; /* coloca los elementos del menú uno al lado de otro */
   margin-right: 10px;
 }
 
@@ -54,6 +55,7 @@ section {
   padding: 10px 30px 40px 30px;
 }
 
+/* Selector descendiente: solo los h2 que están dentro de section */
 section h2 {
   text-align: center;
   color: #556b2f;
@@ -80,6 +82,7 @@ aside {
   padding: 15px;
 }
 
+/* div#id y p.clase: así se escribe en el CSS el id y la clase del HTML */
 aside div#publicidad {
   background-color: white;
   border: 2px solid blue;

@@ -2,9 +2,12 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Descripción de la página que usan los buscadores -->
     <meta name="description" content="Práctica 5: horario escolar hecho con tablas HTML y CSS." />
     <title>Horario - Práctica 5 (Tablas)</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
     <link rel="stylesheet" href="css/estilos.css" type="text/css" />
   </head>
   <body>
@@ -12,7 +15,9 @@
 
     <main>
       <table>
+        <!-- caption: título de la tabla -->
         <caption>Horario</caption>
+        <!-- tr: fila de la tabla | th: celda de encabezado | td: celda normal -->
         <tr>
           <th>Lunes</th>
           <th>Martes</th>
@@ -27,6 +32,7 @@
           <td>Informática</td>
           <td>Tecnología</td>
         </tr>
+        <!-- Clase que cambia el color de fondo de esta fila -->
         <tr class="alterna">
           <td>Matemáticas</td>
           <td>Matemáticas</td>
@@ -80,6 +86,7 @@
         <tr>
           <th>8:30 - 9:25</th>
           <td>Tecnología</td>
+          <!-- rowspan="2": esta celda ocupa dos filas hacia abajo -->
           <td rowspan="2">Informática</td>
           <td>Informática</td>
           <td>Informática</td>
@@ -102,6 +109,7 @@
         </tr>
         <tr class="alterna">
           <th>11:15 - 11:45</th>
+          <!-- colspan="5": esta celda ocupa cinco columnas hacia la derecha -->
           <td colspan="5">RECREO</td>
         </tr>
         <tr>

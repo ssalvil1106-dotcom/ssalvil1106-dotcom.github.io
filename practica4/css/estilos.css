@@ -4,8 +4,8 @@ body {
   font-weight: normal;
   color: black;
   background-color: #e9ecfc;
-  width: 800px;
-  margin: 0 auto;
+  width: 800px; /* ancho fijo de la página */
+  margin: 0 auto; /* auto a los lados centra la página */
 }
 
 h1 {
@@ -23,7 +23,7 @@ h2 {
   color: blue;
   text-align: right;
   border-bottom: 1px solid navy;
-  clear: both;
+  clear: both; /* evita que se coloque al lado de las imágenes con float */
 }
 
 ol {
@@ -32,14 +32,15 @@ ol {
   font-weight: normal;
   color: blue;
   background-color: yellow;
-  border: 2px dashed black;
+  border: 2px dashed black; /* borde discontinuo */
   text-align: left;
   width: 40%;
-  margin: 20px 0 20px 50px;
-  padding: 20px 50px;
+  margin: 20px 0 20px 50px; /* arriba, derecha, abajo, izquierda */
+  padding: 20px 50px; /* arriba y abajo 20px, izquierda y derecha 50px */
 }
 
 /* Imágenes que acompañan a los párrafos (float) */
+/* float: la imagen se pega a un lado y el texto la rodea */
 img.derecha {
   float: right;
   margin-left: 10px;
@@ -47,11 +48,12 @@ img.derecha {
 
 img.izquierda {
   float: left;
-  clear: both;
+  clear: both; /* evita que se coloque al lado de las imágenes con float */
   margin-right: 10px;
 }
 
 /* Clases del presupuesto */
+/* p.nombre: clase aplicada solo a párrafos (class="presupuesto") */
 p.presupuesto {
   background-color: white;
   text-align: center;
@@ -59,6 +61,7 @@ p.presupuesto {
   font-size: 24px;
 }
 
+/* span.nombre: clase aplicada solo a elementos span */
 span.precio {
   color: red;
 }
@@ -78,5 +81,5 @@ a:visited {
 
 a:hover {
   color: red;
-  text-decoration: none;
+  text-decoration: none; /* quita el subrayado */
 }

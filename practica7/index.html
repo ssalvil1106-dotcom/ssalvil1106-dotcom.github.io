@@ -2,9 +2,12 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Descripción de la página que usan los buscadores -->
     <meta name="description" content="Formulario de inscripción a una agrupación del Carnaval de Cádiz hecho con HTML5 y CSS3." />
     <title>Inscripción Carnaval de Cádiz - Práctica 7 (Formulario)</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
     <link rel="stylesheet" href="css/estilos.css" type="text/css" />
   </head>
   <body>
@@ -14,12 +17,16 @@
     </header>
 
     <main>
+      <!-- form: action es a dónde se envían los datos y method cómo (get = dentro de la URL) -->
       <form action="#" method="get">
+        <!-- fieldset agrupa campos relacionados y legend pone el título del grupo -->
         <fieldset>
           <legend>Datos personales</legend>
 
           <p>
+            <!-- label se une a su campo con for = id del input; al pulsar el texto se selecciona el campo -->
             <label for="nombre">Nombre:</label>
+            <!-- required: el navegador obliga a rellenar el campo antes de enviar -->
             <input type="text" id="nombre" name="nombre" size="30" required />
           </p>
           <p>
@@ -28,14 +35,17 @@
           </p>
           <p>
             <label for="email">Correo electrónico:</label>
+            <!-- type="email" comprueba que el texto tenga forma de correo -->
             <input type="email" id="email" name="email" size="30" required />
           </p>
           <p>
             <label for="telefono">Teléfono:</label>
+            <!-- maxlength: número máximo de caracteres -->
             <input type="text" id="telefono" name="telefono" size="12" maxlength="9" />
           </p>
           <p>
             <label for="clave">Contraseña:</label>
+            <!-- type="password" oculta lo que se escribe -->
             <input type="password" id="clave" name="clave" size="20" required />
           </p>
         </fieldset>
@@ -45,6 +55,7 @@
 
           <p>
             <label for="tipo">Tipo de agrupación:</label>
+            <!-- select: lista desplegable | option: cada una de las opciones -->
             <select id="tipo" name="tipo">
               <option value="chirigota">Chirigota</option>
               <option value="comparsa">Comparsa</option>
@@ -55,6 +66,7 @@
 
           <p>Experiencia previa:</p>
           <p>
+            <!-- radio: con el mismo name solo se puede marcar uno; checked = marcado por defecto -->
             <input type="radio" id="exp-si" name="experiencia" value="si" />
             <label for="exp-si">Sí</label>
             <input type="radio" id="exp-no" name="experiencia" value="no" checked />
@@ -63,6 +75,7 @@
 
           <p>Qué sabes hacer:</p>
           <p>
+            <!-- checkbox: se pueden marcar varias opciones a la vez -->
             <input type="checkbox" id="cantar" name="habilidades" value="cantar" />
             <label for="cantar">Cantar</label>
             <input type="checkbox" id="instrumento" name="habilidades" value="instrumento" />
@@ -81,6 +94,7 @@
             <label for="comentarios">¿Por qué quieres participar?</label>
           </p>
           <p>
+            <!-- textarea: cuadro de texto grande (rows = filas, cols = columnas) -->
             <textarea id="comentarios" name="comentarios" rows="5" cols="50"></textarea>
           </p>
           <p>
@@ -90,6 +104,7 @@
         </fieldset>
 
         <p class="botones">
+          <!-- submit envía el formulario | reset borra todos los datos escritos -->
           <input type="submit" value="Enviar inscripción" />
           <input type="reset" value="Borrar todo" />
         </p>
