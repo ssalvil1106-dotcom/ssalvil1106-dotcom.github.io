@@ -12,6 +12,7 @@ Repositorio con mis trabajos del módulo Aplicaciones Web (2º SMR), publicados 
 - Práctica 5: https://ssalvil1106-dotcom.github.io/practica5/
 - Práctica 6: https://ssalvil1106-dotcom.github.io/practica6/
 - Práctica 7 (formulario): https://ssalvil1106-dotcom.github.io/practica7/
+- Práctica 8 (multimedia): https://ssalvil1106-dotcom.github.io/multimedias/
 - Onírica (WordPress, copia estática): https://ssalvil1106-dotcom.github.io/onirica/
 - Examen: https://ssalvil1106-dotcom.github.io/examen-apweb/
 

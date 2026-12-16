@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Hace que la página se adapte al ancho de la pantalla (móviles) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Descripción de la página que usan los buscadores -->
+    <meta
+      name="description"
+      content="Página multimedia sobre GTA VI con imágenes, audio y vídeos."
+    />
+    <title>GTA VI - Página multimedia</title>
+    <!-- Enlaza el fichero de estilos con ruta relativa (carpeta css) -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>GTA VI</h1>
+      <p>Grand Theft Auto VI: bienvenidos a Leonida</p>
+    </header>
+
+    <!-- Menú con enlaces internos: #nombre salta al elemento que tiene ese id -->
+    <nav>
+      <ul>
+        <li><a href="#info">El juego</a></li>
+        <li><a href="#galeria">Imágenes</a></li>
+        <li><a href="#audio">Audio</a></li>
+        <li><a href="#video">Vídeo</a></li>
+        <li><a href="#trailers">Tráileres</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="info">
+        <h2>El juego</h2>
+        <p>
+          GTA VI es un videojuego de Rockstar Games protagonizado por Jason
+          Duval y Lucia Caminos. La historia transcurre en el estado ficticio de
+          Leonida, donde se encuentra la ciudad de Vice City.
+        </p>
+        <ul>
+          <li>Fecha de lanzamiento: 19 de noviembre de 2026.</li>
+          <li>Consolas: PlayStation 5 y Xbox Series X|S.</li>
+        </ul>
+      </section>
+
+      <section id="galeria">
+        <h2>Imágenes</h2>
+        <p>Paisajes de Leonida. Pulsa una imagen para ampliarla o reducirla.</p>
+        <div class="galeria">
+          <!-- figure agrupa una imagen con su pie de foto (figcaption) -->
+          <figure>
+            <img
+              src="imagenes/playa.png"
+              alt="Playa con un paseo de madera, edificios al fondo y el logotipo de GTA VI"
+              width="650"
+              height="362"
+            />
+            <figcaption>Las playas</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="imagenes/ciudad.png"
+              alt="La ciudad y el puerto al anochecer, con rascacielos iluminados"
+              width="1836"
+              height="1018"
+            />
+            <figcaption>La ciudad de noche</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="imagenes/pantano.png"
+              alt="Coches y un helicóptero de policía cruzando un pantano"
+              width="616"
+              height="340"
+            />
+            <figcaption>Los pantanos</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="audio">
+        <h2>Audio</h2>
+        <p>Música para ambientar la página.</p>
+        <!-- audio: reproductor de sonido; controls muestra los botones de play y volumen -->
+        <audio controls loop>
+          <!-- source: fichero que se reproduce y su tipo (loop en audio hace que se repita) -->
+          <source src="audio/musica.mp3" type="audio/mpeg" />
+          Tu navegador no puede reproducir audio.
+        </audio>
+      </section>
+
+      <section id="video">
+        <h2>Vídeo</h2>
+        <p>Animación propia de un atardecer en la costa, con el principio de la canción.</p>
+        <!-- video: reproductor de vídeo; poster es la imagen que se ve antes de darle al play -->
+        <video
+          controls
+          width="640"
+          height="360"
+          poster="imagenes/portada-video.jpg"
+        >
+          <source src="video/atardecer.mp4" type="video/mp4" />
+          Tu navegador no puede reproducir vídeo.
+        </video>
+      </section>
+
+      <section id="trailers">
+        <h2>Tráileres oficiales</h2>
+
+        <h3>Tráiler 1</h3>
+        <!-- iframe: inserta otra web dentro de la nuestra, aquí el reproductor de YouTube -->
+        <!-- En src la dirección debe ser /embed/ + el código del vídeo (watch?v= no se puede insertar) -->
+        <!-- allowfullscreen permite ver el vídeo en pantalla completa -->
+        <iframe
+          width="640"
+          height="360"
+          src="https://www.youtube.com/embed/wfmGpSuIP44"
+          title="Tráiler 1 de Grand Theft Auto VI"
+          allowfullscreen
+        ></iframe>
+        <!-- Enlace de reserva por si YouTube no deja ver el vídeo dentro de la página -->
+        <p>
+          <a
+            href="https://www.youtube.com/watch?v=wfmGpSuIP44&list=PLbqluUC43r8IPjPncaqQ5hBJBq70vLmrd&index=1"
+            target="_blank"
+            >Ver el tráiler 1 en YouTube</a
+          >
+        </p>
+
+        <h3>Tráiler 2</h3>
+        <iframe
+          width="640"
+          height="360"
+          src="https://www.youtube.com/embed/YEdYYYNdHw4"
+          title="Tráiler 2 de Grand Theft Auto VI"
+          allowfullscreen
+        ></iframe>
+        <p>
+          <a href="https://www.youtube.com/watch?v=YEdYYYNdHw4" target="_blank"
+            >Ver el tráiler 2 en YouTube</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Página de clase sin relación con Rockstar Games. GTA VI, sus imágenes y
+        sus vídeos pertenecen a sus propietarios.
+      </p>
+    </footer>
+    <!-- script: carga el fichero de JavaScript; va al final para que las imágenes ya existan -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

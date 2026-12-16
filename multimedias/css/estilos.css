@@ -1,0 +1,114 @@
+body {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 14px;
+  color: white;
+  background-color: #1b1035;
+  margin: 0;
+}
+
+header {
+  background-color: #2b1d4e;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 56px;
+  color: #ff4fa3;
+  margin: 0;
+}
+
+/* Menú horizontal */
+nav {
+  background-color: black;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+nav ul li {
+  display: inline; /* pone los elementos de la lista en la misma línea */
+  margin: 0 10px;
+}
+
+/* Orden obligatorio: link, visited, hover */
+a:link {
+  color: #4ce0e0;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #4ce0e0;
+}
+
+a:hover {
+  color: #ffd166;
+}
+
+main {
+  max-width: 800px; /* ancho máximo: en pantallas pequeñas se hace más estrecho */
+  margin: 0 auto;
+  padding: 10px;
+  text-align: center;
+}
+
+h2 {
+  color: #ffd166;
+  border-bottom: 2px solid #ff4fa3;
+  padding-bottom: 5px;
+}
+
+section ul {
+  display: inline-block; /* la lista ocupa solo lo que mide y así queda centrada */
+  text-align: left;
+}
+
+div.galeria {
+  display: grid;
+  /* las imágenes se reparten solas en columnas de al menos 220px */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px; /* separación entre las casillas */
+}
+
+figure {
+  margin: 0;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%; /* no se salen de la pantalla en móviles */
+  border-radius: 8px;
+}
+
+img {
+  height: auto; /* mantiene la proporción al reducirse */
+}
+
+video,
+iframe {
+  border: 2px solid #ff4fa3;
+  aspect-ratio: 16 / 9; /* proporción panorámica */
+  height: auto;
+}
+
+footer {
+  text-align: center;
+  font-size: 11px;
+  padding: 15px;
+}
+
+/* Imágenes de la galería: ocupan todo el ancho de su casilla */
+div.galeria img {
+  width: 100%;
+  cursor: pointer; /* el ratón se convierte en una mano: se puede pulsar */
+}
+
+/* Clase que pone y quita JavaScript al pulsar una imagen */
+figure.grande {
+  grid-column: 1 / -1; /* ocupa todas las columnas de la cuadrícula */
+}
